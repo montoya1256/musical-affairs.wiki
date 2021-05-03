@@ -1,0 +1,61 @@
+# **Database Schema**
+## `users`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| firstName    |  varchar(50)       | not null         |
+| email       | varchar(75)| not null, unique         |
+| username    | varchar(50)| not null, unique         |
+| birthday | datetime | not null |
+| State | varchar(2)| not null|
+| gender | varchar(50)| not null|
+| interested_in | varchar(50)| not null |
+| hashedPassword    | string       | not null         |
+| createdAt  | datetime            | not null         |
+| updatedAt  | datetime            | not null         |
+
+* Unique key at `email`
+* Unique key at `username`
+
+## `artist`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| photo_url | integer |  |
+| name | varchar(100) | not null              |
+| apiId | integer| not null, unique         |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
+
+* Unique key at `apiId `
+
+## `likedArtist`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| userId        | integer   | not null, foreign key |
+| artistId | integer   | not null, foreign key |
+| createdAt    | datetime  | not null              |
+| updatedAt    | datetime  | not null              |
+
+* `userId` references `users` table (Many-to-many)
+* `artistId ` references `artist` table (Many-to-many)
+&nbsp;
+
+## `chat`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| sender_id | integer   | not null, foreign key |
+| reciever_id | integer   | not null, foreign key           |
+| message | text  | not null              |
+| createdAt    | datetime  | not null              |
+| updatedAt    | datetime  | not null              |
+
+* `sender_id ` references `users` table (Many-to-one)
+* `reciever_id ` references `users` table (Many-to-one)
+&nbsp;
