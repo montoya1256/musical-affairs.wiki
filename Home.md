@@ -6,6 +6,7 @@ Welcome to the musical-affairs wiki!
 
 ## Planning Phase
 
+#### [Database Schema](https://github.com/montoya1256/musical-affairs/wiki/Database-Schema)
 #### [API Routes](https://github.com/montoya1256/musical-affairs/wiki/API-Routes)
 #### [Frontend Routes](https://github.com/montoya1256/musical-affairs/wiki/Frontend-Routes)
 #### [MVP-Features](https://github.com/montoya1256/musical-affairs/wiki/MVP-Features)
