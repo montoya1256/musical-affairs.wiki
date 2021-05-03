@@ -7,6 +7,7 @@
 | firstName    |  varchar(50)       | not null         |
 | email       | varchar(75)| not null, unique         |
 | username    | varchar(50)| not null, unique         |
+| profile_pic | varchar(256)| not null |
 | birthday | datetime | not null |
 | State | varchar(2)| not null|
 | gender | varchar(50)| not null|
