@@ -9,7 +9,6 @@
 | username    | varchar(50)| not null, unique         |
 | profile_pic | varchar(256)| not null |
 | birthday | datetime | not null |
-| State | varchar(2)| not null|
 | gender | varchar(50)| not null|
 | interested_in | varchar(50)| not null |
 | hashedPassword    | string       | not null         |
