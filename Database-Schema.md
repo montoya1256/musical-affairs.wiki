@@ -1,4 +1,7 @@
 # **Database Schema**
+
+![Databse schema for musical-affairs](https://github.com/montoya1256/musical-affairs/blob/main/WireFrames/database_schema.png)
+
 ## `users`
 
 | column name | data type | details                   |
