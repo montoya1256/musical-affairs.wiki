@@ -4,7 +4,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| firstName    |  varchar(50)       | not null         |
+| first_name    |  varchar(50)       | not null         |
 | email       | varchar(75)| not null, unique         |
 | username    | varchar(50)| not null, unique         |
 | profile_pic | varchar(256)| not null |
@@ -26,9 +26,9 @@
 | id          | integer   | not null, primary key |
 | photo_url | integer |  |
 | name | varchar(100) | not null              |
-| apiId | integer| not null, unique         |
-| createdAt  | datetime  | not null              |
-| updatedAt  | datetime  | not null              |
+| api_id | integer| not null, unique         |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * Unique key at `apiId `
 
@@ -37,10 +37,10 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| userId        | integer   | not null, foreign key |
-| artistId | integer   | not null, foreign key |
-| createdAt    | datetime  | not null              |
-| updatedAt    | datetime  | not null              |
+| user_id        | integer   | not null, foreign key |
+| artist_id | integer   | not null, foreign key |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `userId` references `users` table (Many-to-many)
 * `artistId ` references `artist` table (Many-to-many)
@@ -54,8 +54,8 @@
 | sender_id | integer   | not null, foreign key |
 | reciever_id | integer   | not null, foreign key           |
 | message | text  | not null              |
-| createdAt    | datetime  | not null              |
-| updatedAt    | datetime  | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `sender_id ` references `users` table (Many-to-one)
 * `reciever_id ` references `users` table (Many-to-one)
