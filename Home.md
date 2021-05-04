@@ -11,3 +11,4 @@ Welcome to the musical-affairs wiki!
 #### [Frontend Routes](https://github.com/montoya1256/musical-affairs/wiki/Frontend-Routes)
 #### [MVP-Features](https://github.com/montoya1256/musical-affairs/wiki/MVP-Features)
 #### [User Stories](https://github.com/montoya1256/musical-affairs/wiki/User-Stories)
+#### [WireFrame](https://github.com/montoya1256/musical-affairs/wiki/Wireframe)
