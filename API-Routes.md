@@ -19,8 +19,7 @@
 -`/search/similar/:artistName`
     - **GET** multiple artist that are similar to the provided artist
 
-## Messages
-- `/messages/:username`
+## Chat
+- `/chat/:username`
     - **GET** messages sent from a user
     - **POST** message to send to a user
-    - **DELETE** a message sent to a user
