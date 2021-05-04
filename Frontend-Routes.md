@@ -9,14 +9,11 @@ ___
 - `GET /artist`
 ____
 
-### `/favorites/:userId`
+### `/favorites`
 #### You will be able to see all the artist that you have favorited
-- `GET /favorites/:userId`
-- `POST /favorites/:userId` (unfavorite an artist)
+- `GET /favorites/`
 ___
 
-### `/chat/:senderId/:recipentId`
+### `/chat`
 #### you will be able to chat with another person
-- `GET /chat/:senderId/:recipentId` (load all messages)
-- `POST /chat/:senderId/:recipentId` (post a new message)
-- `POST /chat/:senderId/:recipentId/:chatId` (delete / edit a message sent)
+- `GET /chat/:id` (load all messages for that user)
