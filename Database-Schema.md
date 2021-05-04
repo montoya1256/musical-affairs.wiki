@@ -30,7 +30,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* Unique key at `apiId `
+* Unique key at `api_id `
 
 ## `likedArtist`
 
@@ -42,8 +42,8 @@
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
-* `userId` references `users` table (Many-to-many)
-* `artistId ` references `artist` table (Many-to-many)
+* `user_id` references `users` table (Many-to-many)
+* `artist_id ` references `artist` table (Many-to-many)
 &nbsp;
 
 ## `chat`
